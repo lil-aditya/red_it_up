@@ -4,6 +4,8 @@ A daily chain-reaction puzzle for Reddit, built on Devvit Web.
 
 Every night a lake fills with lanterns, and you get a few matches. Strike a lantern and its flame jumps to the lanterns around it, each kind in its own way. Light as many as you can before your matches run out. Each night has a **par**: the most lanterns it's possible to light, computed exactly. When you finish, you see where everyone else struck their matches.
 
+**Play it:** [r/WickLanterns](https://www.reddit.com/r/WickLanterns/) · [tonight's post](https://www.reddit.com/r/WickLanterns/comments/1ygcqtw/wick_3_wednesday_dec_9_glow/) · [app listing](https://developers.reddit.com/apps/wick-lanterns)
+
 ## How to play
 
 - Tap a lantern to see how far its light would spread. Tap it again (or **Strike**) to light it.
@@ -69,7 +71,7 @@ npm run deploy       # type-check, lint, then devvit upload (does not publish)
 
 After installing, use the subreddit's mod menu item **Post today's Wick lanterns** if no post appeared.
 
-If `devvit upload` says the name `wick-daily` is taken, change `name` in both `devvit.json` and `package.json`.
+The app is registered as `wick-lanterns`. To run your own copy, pick a new name and change `name` in both `devvit.json` and `package.json`. App icons must be under 500 KB.
 
 ## How it works
 
